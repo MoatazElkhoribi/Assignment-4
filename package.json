@@ -1,0 +1,18 @@
+{
+  "name": "moataz-elkhoribi-node-c-45-sunday-wednesday-4-7-online-assignment4-01003319252",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "keywords": [],
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
